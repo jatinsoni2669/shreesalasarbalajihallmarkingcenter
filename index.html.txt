@@ -1,0 +1,80 @@
+index.html
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Salasar Balaji Hallmark Center - Hallmarking Overview</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://via.placeholder.com/100x50?text=Logo" alt="Shree Salasar Balaji Logo"> <!-- Replace with real logo -->
+                <h1>Shree Salasar Balaji Hallmark Center</h1>
+            </div>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="menu-toggle">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="overview">
+            <h2>What is Hallmarking?</h2>
+            <p>Hallmarking is a certification process that guarantees the purity and quality of precious metals like gold and silver. At Shree Salasar Balaji Hallmark Center, we provide reliable hallmarking services to ensure your jewelry meets national standards.</p>
+            <img src="https://via.placeholder.com/600x300?text=Hallmarking+Image" alt="Hallmarking Process" class="section-image"> <!-- Replace with real image -->
+        </section>
+
+        <section id="process">
+            <h2>The Hallmarking Process</h2>
+            <ol>
+                <li><strong>Submission:</strong> Bring your gold or silver items to our center.</li>
+                <li><strong>Testing:</strong> We use advanced equipment to test purity.</li>
+                <li><strong>Certification:</strong> Receive a BIS-compliant hallmark stamp.</li>
+                <li><strong>Pickup:</strong> Collect your certified items.</li>
+            </ol>
+        </section>
+
+        <section id="benefits">
+            <h2>Benefits of Hallmarking</h2>
+            <ul>
+                <li>Assures authenticity and purity.</li>
+                <li>Increases resale value.</li>
+                <li>Builds consumer trust.</li>
+                <li>Complies with Indian laws.</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Address: 123 Main Street, Jaipur, Rajasthan, India</p>
+            <p>Phone: +91-123-456-7890</p>
+            <p>Email: info@shreesalasarbalaijihallmark.com</p>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Shree Salasar Balaji Hallmark Center. All rights reserved. | Powered by BIS Standards</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
